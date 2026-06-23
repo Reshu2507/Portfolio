@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Reshma B - Data Science Student and Prompt Engineer Intern candidate. Experienced in Generative AI, NLP, and Machine Learning.">
+    <title>Reshma B | Prompt Engineer Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" id="nav-logo-link">Reshma<span>.B</span></a>
+            <nav class="nav-menu" id="nav-menu-bar">
+                <a href="#about" class="nav-link" id="nav-link-about">About</a>
+                <a href="#skills" class="nav-link" id="nav-link-skills">Skills</a>
+                <a href="#experience" class="nav-link" id="nav-link-exp">Experience</a>
+                <a href="#projects" class="nav-link" id="nav-link-proj">Projects</a>
+                <a href="#contact" class="nav-link" id="nav-link-cont">Contact</a>
+            </nav>
+            <div class="nav-socials" id="nav-social-links">
+                <a href="https://github.com/Reshu2507" target="_blank" aria-label="GitHub" id="nav-github-btn"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/reshma-b-cse" target="_blank" aria-label="LinkedIn" id="nav-linkedin-btn"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:reshmabalaji2004@gmail.com" aria-label="Email" id="nav-email-btn"><i class="fas fa-envelope"></i></a>
+            </div>
+            <button class="mobile-toggle" aria-label="Toggle navigation menu" id="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero-section">
+            <div class="hero-glow-1"></div>
+            <div class="hero-glow-2"></div>
+            <div class="hero-content">
+                <span class="hero-badge" id="hero-badge-title"><i class="fas fa-sparkles"></i> Prompt Engineer Intern Candidate</span>
+                <h1 id="hero-main-title">Designing the Interface Between <span class="gradient-text">Human Intent</span> and <span class="gradient-text">Machine Intelligence</span></h1>
+                <p class="hero-subtitle" id="hero-typing-subtitle">Data Science student focusing on Generative AI, NLP, and Machine Learning workflows.</p>
+                <div class="hero-ctas" id="hero-cta-buttons">
+                    <a href="#projects" class="btn btn-primary" id="hero-primary-cta">View Projects</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="container">
+                <h2 class="section-title" id="about-title">Candidate Introduction</h2>
+                <div class="about-grid">
+                    <div class="about-text" id="about-details-text">
+                        <p>I am a Data Science student currently pursuing my Integrated M.Tech in Computer Science Engineering at the <strong>Vellore Institute of Technology (VIT)</strong>. My technical path focuses on understanding language models, optimizing system workflows, and building structured prompt templates to solve real-world problems.</p>
+                        <p>With hands-on experience in using LLMs and AI tools for development, automation, and research, I bridge the gap between complex program logic and natural language generation. I am excited to apply my knowledge of zero-shot, few-shot, and chain-of-thought prompting to design, test, and optimize prompt libraries for production-scale generative systems.</p>
+                        <div class="about-info-grid">
+                            <div class="info-card" id="info-card-edu">
+                                <i class="fas fa-graduation-cap"></i>
+                                <h3>Education</h3>
+                                <p>Integrated M.Tech in CSE (Data Science)<br>VIT Vellore • CGPA: 8.61/10</p>
+                            </div>
+                            <div class="info-card" id="info-card-loc">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <h3>Location</h3>
+                                <p>Vellore, India<br>(Open to Bangalore Onsite)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills section" id="skills">
+            <div class="container">
+                <h2 class="section-title" id="skills-title">Technical Skills</h2>
+                <p class="section-subtitle">A simple, realistic look at my skills and technical tools.</p>
+                
+                <div class="skills-wrapper">
+                    <!-- Skills Navigation Tabs -->
+                    <div class="skills-tabs" id="skills-tab-list">
+                        <button class="skills-tab-btn active" data-target="genai" id="tab-btn-genai">Generative AI & NLP</button>
+                        <button class="skills-tab-btn" data-target="programming" id="tab-btn-prog">Programming & DBs</button>
+                        <button class="skills-tab-btn" data-target="engineering" id="tab-btn-eng">Data & DevOps</button>
+                    </div>
+
+                    <!-- Skills Content Groups -->
+                    <div class="skills-content" id="skills-tab-content">
+                        <!-- GenAI & NLP -->
+                        <div class="skills-pane active" id="pane-genai">
+                            <div class="skills-grid">
+                                <div class="skill-category">
+                                    <h3>Generative AI & NLP</h3>
+                                    <div class="tags-container">
+                                        <span class="tag"><i class="fas fa-bolt"></i> Prompt Engineering</span>
+                                        <span class="tag"><i class="fas fa-brain"></i> NLP</span>
+                                        <span class="tag"><i class="fas fa-network-wired"></i> RAG (Basic)</span>
+                                    </div>
+                                </div>
+                                <div class="skill-category">
+                                    <h3>AI Tools</h3>
+                                    <div class="tags-container">
+                                        <span class="tag"><i class="fas fa-robot"></i> ChatGPT</span>
+                                        <span class="tag"><i class="fas fa-star"></i> Gemini</span>
+                                        <span class="tag"><i class="fas fa-code"></i> GitHub Copilot</span>
+                                        <span class="tag"><i class="fas fa-feather"></i> Claude</span>
+                                    </div>
+                                </div>
+                                <div class="skill-category">
+                                    <h3>Machine Learning</h3>
+                                    <div class="tags-container">
+                                        <span class="tag">Scikit-learn</span>
+                                        <span class="tag">Deep Learning</span>
+                                        <span class="tag">TensorFlow</span>
+                                        <span class="tag">PyTorch</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Programming & DBs -->
+                        <div class="skills-pane" id="pane-programming">
+                            <div class="skills-grid">
+                                <div class="skill-category">
+                                    <h3>Programming</h3>
+                                    <div class="tags-container">
+                                        <span class="tag">Python</span>
+                                        <span class="tag">Java</span>
+                                        <span class="tag">SQL</span>
+                                        <span class="tag">C++</span>
+                                    </div>
+                                </div>
+                                <div class="skill-category">
+                                    <h3>Databases</h3>
+                                    <div class="tags-container">
+                                        <span class="tag">MySQL</span>
+                                        <span class="tag">MongoDB</span>
+                                    </div>
+                                </div>
+                                <div class="skill-category">
+                                    <h3>Frameworks & Dev</h3>
+                                    <div class="tags-container">
+                                        <span class="tag">Flask</span>
+                                        <span class="tag">REST APIs</span>
+                                        <span class="tag">React</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Data & DevOps -->
+                        <div class="skills-pane" id="pane-engineering">
+                            <div class="skills-grid">
+                                <div class="skill-category">
+                                    <h3>Data Engineering</h3>
+                                    <div class="tags-container">
+                                        <span class="tag">ETL Pipelines</span>
+                                        <span class="tag">Apache Airflow</span>
+                                        <span class="tag">Kafka</span>
+                                    </div>
+                                </div>
+                                <div class="skill-category">
+                                    <h3>DevOps & Cloud</h3>
+                                    <div class="tags-container">
+                                        <span class="tag">Docker (Basic)</span>
+                                        <span class="tag">Kubernetes (Basic)</span>
+                                        <span class="tag">AWS</span>
+                                        <span class="tag">Azure (Basics)</span>
+                                        <span class="tag">Git & GitHub</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Education Section -->
+        <section class="experience section" id="experience">
+            <div class="container">
+                <h2 class="section-title" id="experience-title">Experience & Education</h2>
+                <div class="timeline">
+                    <!-- Internship -->
+                    <div class="timeline-item" id="timeline-internship">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Jun 2024 - Present</div>
+                        <div class="timeline-content">
+                            <h3>Generative AI Internship</h3>
+                            <span class="timeline-org">Techobytes Technologies (IIT Madras)</span>
+                            <p>Worked with Large Language Models (LLMs), prompt engineering techniques, and AI-powered chatbot applications. Evaluated AI-generated responses and explored conversational AI workflows and Generative AI applications.</p>
+                        </div>
+                    </div>
+
+                    <!-- Research -->
+                    <div class="timeline-item" id="timeline-research">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Academic Project</div>
+                        <div class="timeline-content">
+                            <h3>Research Paper Author</h3>
+                            <span class="timeline-org">NLP Adversarial Attacks Study</span>
+                            <p>Authored a review paper on adversarial attacks and defense mechanisms in NLP, analyzing language model vulnerabilities and evaluating existing defense and mitigation strategies.</p>
+                        </div>
+                    </div>
+
+                    <!-- Education -->
+                    <div class="timeline-item" id="timeline-education">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2022 - Present</div>
+                        <div class="timeline-content">
+                            <h3>Integrated M.Tech in CSE (Data Science)</h3>
+                            <span class="timeline-org">Vellore Institute of Technology, Vellore</span>
+                            <p>Focusing on Data Science methodologies, machine learning, deep learning, NLP, and database management systems. Current Cumulative GPA: <strong>8.61 / 10</strong>.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certifications -->
+                <div class="certifications-container" id="certifications-grid-section">
+                    <h3 class="subsection-title">Certifications</h3>
+                    <div class="certs-grid">
+                        <div class="cert-card" id="cert-card-azure">
+                            <div class="cert-icon"><i class="fab fa-microsoft"></i></div>
+                            <h4>Microsoft Certified: Azure AI Fundamentals</h4>
+                            <p>Issued by Microsoft (eTrainIndia) • AI-900</p>
+                        </div>
+                        <div class="cert-card" id="cert-card-python">
+                            <div class="cert-icon"><i class="fab fa-python"></i></div>
+                            <h4>Python for Data Analysis</h4>
+                            <p>Issued by VIT Vellore</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects section" id="projects">
+            <div class="container">
+                <h2 class="section-title" id="projects-title">Project Demonstrations</h2>
+                <p class="section-subtitle">Hands-on applications demonstrating programming, API usage, and language model integration.</p>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card" id="project-card-code-explainer">
+                        <div class="project-header">
+                            <span class="project-badge">Generative AI & NLP</span>
+                            <h3>NLP-Based Code Explanation System</h3>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-desc">Developed an NLP-based code explanation system designed to generate structured, human-readable explanations directly from raw source code.</p>
+                            
+                            <div class="project-details">
+                                <strong>Role of Prompt Engineering:</strong>
+                                <p>Applied strict instruction tuning and prompt design to ensure the model analyzes code logic line-by-line rather than summarizing blindly. Used structured JSON outputs and few-shot formatting rules to guarantee response parsing reliability.</p>
+                            </div>
+                            
+                            <div class="project-tech-tags">
+                                <span>Python</span>
+                                <span>Prompt Engineering</span>
+                                <span>NLP</span>
+                                <span>LLM APIs</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card" id="project-card-productivity">
+                        <div class="project-header">
+                            <span class="project-badge">Automation & APIs</span>
+                            <h3>AI-Integrated Productivity & Notes Platform</h3>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-desc">Built a central backend system linking note management with multiple Google Workspace APIs for automated scheduling and productivity workflows.</p>
+                            
+                            <div class="project-details">
+                                <strong>Technical Details:</strong>
+                                <p>Integrated Google Drive, Calendar, Tasks, and Maps APIs. Developed Flask REST APIs to trigger tasks, organize notes, and schedule events parsed from natural language notes (e.g., "Schedule a meeting tomorrow at 3 PM").</p>
+                            </div>
+
+                            <div class="project-tech-tags">
+                                <span>Python</span>
+                                <span>Flask</span>
+                                <span>REST APIs</span>
+                                <span>Google APIs</span>
+                                <span>MySQL</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card" id="project-card-datamesh">
+                        <div class="project-header">
+                            <span class="project-badge">Data Engineering</span>
+                            <h3>Multi-Tenant Data Mesh Platform</h3>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-desc">Designed a modular multi-tenant data mesh architecture designed for decentralized data ownership, analytics processing, and reliable data sharing.</p>
+                            
+                            <div class="project-details">
+                                <strong>Technical Details:</strong>
+                                <p>Constructed robust ETL data pipelines for ingesting and processing tenant data. Used Apache Airflow for scheduling workflows, SQL for parsing and transformation, and Kafka for pipeline data messaging.</p>
+                            </div>
+
+                            <div class="project-tech-tags">
+                                <span>Python</span>
+                                <span>SQL</span>
+                                <span>Apache Airflow</span>
+                                <span>Kafka</span>
+                                <span>MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <h2 class="section-title" id="contact-title">Contact Information</h2>
+            
+                
+                <div class="contact-grid">
+                    <div class="contact-info" id="contact-info-block">
+                        <div class="contact-card">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:reshmabalaji2004@gmail.com">reshmabalaji2004@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <a href="tel:+918825853530">+91 8825853530</a>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Vellore, Tamil Nadu, India (Available for Bangalore Onsite)</p>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <i class="fab fa-linkedin"></i>
+                            <div>
+                                <h4>LinkedIn</h4>
+                                <a href="https://www.linkedin.com/in/reshma-b-cse" target="_blank">linkedin.com/in/reshma-b-cse</a>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <i class="fab fa-github"></i>
+                            <div>
+                                <h4>GitHub</h4>
+                                <a href="https://github.com/Reshu2507" target="_blank">github.com/Reshu2507</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Reshma B. Portfolio designed for Prompt Engineer Internship application.</p>
+        </div>
+    </footer>
+
+    <!-- JS Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
